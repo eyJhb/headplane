@@ -208,6 +208,7 @@ async function discoveryCoalesce(
 		},
 		config.client_id,
 		config.client_secret,
+		oidc.ClientSecretBasic(config.client_secret!),
 	);
 
 	return oidcClient;
